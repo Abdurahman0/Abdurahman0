@@ -11,7 +11,9 @@ I build CRMs, admin dashboards and real-time tools for businesses, and I study a
 ### Tech I use
 
 **Frontend:** React, Next.js, TypeScript, Tailwind CSS, i18next, Recharts, Three.js / R3F, GSAP
+
 **Backend:** NestJS, Node.js / Express, Python (FastAPI), TypeORM, PostgreSQL, SQLite, Redis, RabbitMQ
+
 **Tools:** Git, Docker, Playwright, Vite, Linux
 
 ### Selected projects
