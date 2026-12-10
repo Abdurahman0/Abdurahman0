@@ -1,6 +1,6 @@
 ## Hi, I'm Abdurahmon 👋
 
-**Frontend & Full-Stack Developer** — React · Next.js · TypeScript · Node.js
+**Frontend & Full-Stack Developer** — React · Next.js · TypeScript · Node.js  
 Based in **Busan, South Korea** (student at Dong-A University) · English **C1** · open to **remote** work.
 
 I build CRM and admin dashboards, POS / ordering tools and business web apps, and I also work on mobile apps with Flutter and React Native.
@@ -41,7 +41,3 @@ CRM/ERP admin panels (leads, contracts, KPI dashboards, call logs, multi-languag
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/abdurahman-rahmanbekov-433618321/) · [GitHub](https://github.com/Abdurahman0)
-
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdurahman0&layout=compact&hide_border=true" />
-</p>
